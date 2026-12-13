@@ -2282,6 +2282,64 @@
     {
       "deadlines": [
         {
+          "date": "2026-05-05T11:59:59Z",
+          "label": "Abstract registration deadline",
+          "timezone": "AoE",
+          "type": "abstract"
+        },
+        {
+          "date": "2026-05-07T11:59:59Z",
+          "label": "Paper submission deadline",
+          "timezone": "AoE",
+          "type": "paper"
+        },
+        {
+          "date": "2026-05-07T11:59:59Z",
+          "label": "Supplementary materials deadline",
+          "timezone": "AoE",
+          "type": "supplementary"
+        },
+        {
+          "date": "2026-07-23T11:59:59Z",
+          "label": "Reviews released to authors",
+          "timezone": "AoE",
+          "type": "review_release"
+        },
+        {
+          "date": "2026-07-27T12:00:00Z",
+          "label": "Author + Reviewer + AC Discussion Period starts",
+          "timezone": "AoE",
+          "type": "rebuttal_start"
+        },
+        {
+          "date": "2026-08-04T11:59:59Z",
+          "label": "Author + Reviewer + AC Discussion Period ends",
+          "timezone": "AoE",
+          "type": "rebuttal_end"
+        },
+        {
+          "date": "2026-09-25T11:59:59Z",
+          "label": "Author notification",
+          "timezone": "AoE",
+          "type": "notification"
+        }
+      ],
+      "end": "2026-12-12",
+      "fullName": "Conference on Neural Information Processing Systems",
+      "id": "neurips26",
+      "link": "https://neurips.cc/",
+      "series": "neurips",
+      "source": "hf",
+      "start": "2026-12-06",
+      "tags": [
+        "machine-learning"
+      ],
+      "title": "NeurIPS",
+      "year": 2026
+    },
+    {
+      "deadlines": [
+        {
           "date": "2025-11-04T11:59:59Z",
           "label": "Paper submission deadline",
           "timezone": "AoE",
@@ -3758,6 +3816,23 @@
       "role": "main",
       "start": "2026-09-27",
       "venue": "Strasbourg Convention Center"
+    },
+    {
+      "access": "registration",
+      "city": "Sydney",
+      "conferenceId": "neurips26",
+      "country": "Australia",
+      "end": "2026-12-12",
+      "id": "neurips26@main",
+      "lat": -33.8698439,
+      "link": "https://neurips.cc/",
+      "lng": 151.2082848,
+      "name": "NeurIPS 2026",
+      "official": true,
+      "presentsPapers": true,
+      "role": "main",
+      "start": "2026-12-06",
+      "venue": "International Convention Centre, Sydney"
     },
     {
       "access": "registration",
